@@ -1,1 +1,1 @@
-30s,{}=swap.0-2 frame{alarm,+$412},VO{I slept,AI traded},text{What broke at 2am?}=loop.2-word UPPER,Montserrat Black 90 white,blk edge,60%down,yellow $/times=stakes.2{trades},rehook 8{glitch},16{-$300},26 reveal{typo}>0s.img Flux 9:16 seed7,VO 11Labs Adam 1.1x,CapCut caps+cut/2s
+30s,{}=swap.0-2 phone{2AM,+$412},VO{I slept,AI traded},text{What broke at 2am?}=loop.2 words/pop,Montserrat Black 8%H white,blk edge,60%down,yellow $/times=stakes.rehook 5{900 shares},12{-$300},20{1 char},26 pays{typo .1>10}>0s.Flux 9:16 seed7,11Labs Adam 1.1x,CapCut caps,cut 2s

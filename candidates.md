@@ -1,6 +1,14 @@
 # Candidates — Best AI Shorts Formula
 
-## v5 (chosen) — Quick fourth rework, 279 chars
+## v6 (chosen) — Quick fifth rework, 279 chars
+
+Final entry text, python-measured **279 characters / 279 bytes**, pure ASCII, single line:
+
+> 30s,{}=swap.0-2 phone{2AM,+$412},VO{I slept,AI traded},text{What broke at 2am?}=loop.2 words/pop,Montserrat Black 8%H white,blk edge,60%down,yellow $/times=stakes.rehook 5{900 shares},12{-$300},20{1 char},26 pays{typo .1>10}>0s.Flux 9:16 seed7,11Labs Adam 1.1x,CapCut caps,cut 2s
+
+Quick's new finished text used verbatim, including "phone{2AM,+$412}" (not "frame{alarm,+$412}"), "2 words/pop", "Montserrat Black 8%H", "rehook 5{900 shares},12{-$300},20{1 char},26 pays{typo .1>10}" and "cut 2s" exactly as written — no abbreviations expanded or "fixed". Its reported count (279) was re-measured with python in-session and confirmed exactly 279 — one under the 1–280 gate, no compression needed. Fixes kept: swap-based template (`{}` slots, `{ }=swap`), 0–2s phone frame bundling 2AM/+$412/VO/on-screen-text loop, 2-words-per-pop Montserrat Black 8%H captions with black edge, 60% down, yellow = stakes, re-hooks at 5s (900 shares), 12s (−$300), 20s (1 char) and 26s pays off with the typo twist (`.1>10`) looping back to 0s, tool chain Flux 9:16 seed 7 + 11Labs Adam 1.1x + CapCut caps with cuts every 2s. Dropped vs v5: the alarm/frame hook, "2-word UPPER", "Montserrat Black 90", the single-slot beats (2 trades, 8 glitch, 16 −$300, 26 reveal) in favour of four dated re-hook beats.
+
+## v5 (superseded) — Quick fourth rework, 279 chars, Quick re-review 21/25
 
 Final entry text, python-measured **279 characters / 279 bytes**, pure ASCII, single line:
 
