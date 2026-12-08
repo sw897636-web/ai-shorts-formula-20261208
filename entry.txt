@@ -1,1 +1,1 @@
-30s 9:16 H0-2:6am alarm,+$412;VO 'I slept. AI traded' text 'What broke at 2am?'=loop.C:2-word,Montserrat Black 90 white,black stroke,60%up,yellow $/times=stakes.R:2-8 log;rehook 8 glitch,16 -$300;16-26 fix;26-30 2am reveal>6am.T:GPT-4o,ElevenLabs Adam 1.1x,Flux,CapCut caps cut/2s
+30s 9:16,{}=slot.0-2 frame{alarm,+$412},VO{I slept,AI traded},text{What broke at 2am?}=loop.2-word caps,Montserrat Black 90 white,60%down,yellow $/times=stakes.2-8{trades};8-16{glitch,chart};16-26{-$300,fix};26-30{2am}>0s;rehooks 8,16.Flux 9:16,11Labs Adam 1.1x,CapCut caps,cut/2s

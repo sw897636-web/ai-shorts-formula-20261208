@@ -18,7 +18,9 @@ Writes the formula (280 characters, within the 1–280 gate) to `/output/entry.t
 
 ## The formula
 
-- **H — Hook lock (0–2s):** 6am alarm frame, +$412 on screen, voiceover *"I slept. AI traded"* plus on-screen text *"What broke at 2am?"* as the open loop.
-- **C — Caption system:** 2-word lines, Montserrat Black 90, white with black stroke, placed 60% up, yellow on `$` amounts and times — the stakes.
-- **R — Retention map:** 2–8s activity log; re-hook at 8s (glitch); 16s −$300 dip; 16–26s fix; 26–30s 2am reveal loops back to the 6am alarm.
-- **T — Tool chain:** GPT-4o script, ElevenLabs Adam at 1.1x, Flux visuals, CapCut captions with a cut every 2s.
+Slot-based template — `{}` marks a slot to fill per Short, so the same formula reruns on a new Short by swapping the slot contents.
+
+- **Hook lock (0–2s):** one frame holding alarm, +$412, voiceover *"I slept, AI traded"*, and on-screen text *"What broke at 2am?"* as the open loop.
+- **Caption system:** 2-word lines, Montserrat Black 90, white, placed 60% down, yellow on `$` amounts and times — the stakes.
+- **Retention map:** 2–8s trades; 8–16s glitch + chart; 16–26s −$300 dip and fix; 26–30s 2am reveal loops back to 0s. Named re-hooks at 8s and 16s.
+- **Tool chain:** Flux visuals at 9:16, 11Labs Adam at 1.1x, CapCut captions with a cut every 2s.

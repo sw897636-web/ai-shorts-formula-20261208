@@ -1,6 +1,14 @@
 # Candidates — Best AI Shorts Formula
 
-## v3 (chosen) — Quick second rework, 280 chars
+## v4 (chosen) — Quick third rework, 280 chars
+
+Final entry text, python-measured **280 characters / 280 bytes**, pure ASCII, single line:
+
+> 30s 9:16,{}=slot.0-2 frame{alarm,+$412},VO{I slept,AI traded},text{What broke at 2am?}=loop.2-word caps,Montserrat Black 90 white,60%down,yellow $/times=stakes.2-8{trades};8-16{glitch,chart};16-26{-$300,fix};26-30{2am}>0s;rehooks 8,16.Flux 9:16,11Labs Adam 1.1x,CapCut caps,cut/2s
+
+Quick's new finished text used verbatim, including "11Labs" as written (abbreviation for ElevenLabs, not expanded). Its reported count (280) was re-measured with python in-session and confirmed exactly 280 — inside the 1–280 gate, no compression needed. Fixes kept: slot-based template (`{}` slots, `{ }=slot`), 0–2s frame bundling alarm/+$412/VO/on-screen-text loop, captions moved to 60% down with yellow = stakes, retention beats as slot groups (2–8 trades, 8–16 glitch+chart, 16–26 −$300+fix, 26–30 2am reveal looping back to 0s) with named re-hooks at 8 and 16, tool chain Flux 9:16 + 11Labs Adam 1.1x + CapCut caps with cuts every 2s. Dropped vs v3: GPT-4o and the black stroke.
+
+## v3 (superseded) — Quick second rework, 280 chars, Quick re-review 20/25
 
 Final entry text, python-measured **280 characters / 280 bytes**, pure ASCII, single line:
 
