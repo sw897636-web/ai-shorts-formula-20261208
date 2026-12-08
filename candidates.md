@@ -1,6 +1,14 @@
 # Candidates — Best AI Shorts Formula
 
-## v6 (chosen) — Quick fifth rework, 279 chars
+## v7 (chosen) — Quick sixth rework, 279 chars
+
+Final entry text, python-measured **279 characters / 279 bytes**, pure ASCII, single line:
+
+> 25s,{}=swap.0-2 phone{+$412},VO{I slept,AI traded},txt{What broke?}=loop.2-word pop,Montserrat Black 8%H white,60%down,yellow $=stakes.rehook 5{900 shares},10{-$300},15{meant 9},20 pays{9>900 typo}>0s.Flux dev 9:16 seed7'phone,dark',Kling zoom,11Labs Adam 1.1x,CapCut caps,cut 2s
+
+Quick's new finished text used verbatim, including "25s", "phone{+$412}", "txt{What broke?}" (not "text{What broke at 2am?}"), "yellow $=stakes", "rehook 5{900 shares},10{-$300},15{meant 9},20 pays{9>900 typo}" and "Flux dev 9:16 seed7'phone,dark',Kling zoom" exactly as written — no abbreviations expanded or "fixed". Its reported count (279) was re-measured with python in-session and confirmed exactly 279 — one under the 1–280 gate, no compression needed. Fixes kept: swap-based template (`{}` slots, `{ }=swap`), 25s runtime, 0–2s phone frame bundling +$412/VO/on-screen-text loop, 2-word pop Montserrat Black 8%H captions, 60% down, yellow $ = stakes, re-hooks at 5s (900 shares), 10s (−$300), 15s (meant 9) and 20s pays off with the typo twist (`9>900`) looping back to 0s, tool chain Flux dev 9:16 seed 7 'phone,dark' + Kling zoom + 11Labs Adam 1.1x + CapCut caps with cuts every 2s. Dropped vs v6: "30s", "2AM", "text{What broke at 2am?}", "blk edge", "$/times" in favour of the shorter 25s cut, the "What broke?" loop, and the four dated re-hook beats with the "meant 9" / "9>900 typo" payoff.
+
+## v6 (superseded) — Quick fifth rework, 279 chars, Quick re-review 22/25
 
 Final entry text, python-measured **279 characters / 279 bytes**, pure ASCII, single line:
 

@@ -20,7 +20,7 @@ Writes the formula (279 characters, within the 1–280 gate) to `/output/entry.t
 
 Swap-based template — `{}` marks a slot to swap per Short, so the same formula reruns on a new Short by swapping the slot contents.
 
-- **Hook lock (0–2s):** one phone frame holding 2AM, +$412, voiceover *"I slept, AI traded"*, and on-screen text *"What broke at 2am?"* as the open loop.
-- **Caption system:** 2 words per pop, Montserrat Black at 8% of frame height, white with black edge, placed 60% down, yellow on `$` amounts and times — the stakes.
-- **Retention map:** re-hook at 5s with 900 shares; 12s −$300 dip; 20s "1 char"; 26s pays off with a typo twist (`.1>10`) loops back to 0s.
-- **Tool chain:** Flux image visuals at 9:16, seed 7; 11Labs Adam voiceover at 1.1x; CapCut captions with a cut every 2s.
+- **Hook lock (0–2s):** one phone frame holding +$412, voiceover *"I slept, AI traded"*, and on-screen text *"What broke?"* as the open loop.
+- **Caption system:** 2-word pop, Montserrat Black at 8% of frame height, white, placed 60% down, yellow on `$` — the stakes.
+- **Retention map:** re-hook at 5s with 900 shares; 10s −$300 dip; 15s "meant 9"; 20s pays off with a typo twist (`9>900`) loops back to 0s.
+- **Tool chain:** Flux dev image visuals at 9:16, seed 7, `'phone,dark'`; Kling zoom; 11Labs Adam voiceover at 1.1x; CapCut captions with a cut every 2s.
