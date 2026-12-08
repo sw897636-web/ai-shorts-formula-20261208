@@ -1,6 +1,16 @@
 # Candidates — Best AI Shorts Formula
 
-## v2 (chosen) — Quick 15/25 rework, 280 chars
+## v3 (chosen) — Quick second rework, 280 chars
+
+Final entry text, python-measured **280 characters / 280 bytes**, pure ASCII, single line:
+
+> 30s 9:16 H0-2:6am alarm,+$412;VO 'I slept. AI traded' text 'What broke at 2am?'=loop.C:2-word,Montserrat Black 90 white,black stroke,60%up,yellow $/times=stakes.R:2-8 log;rehook 8 glitch,16 -$300;16-26 fix;26-30 2am reveal>6am.T:GPT-4o,ElevenLabs Adam 1.1x,Flux,CapCut caps cut/2s
+
+Quick's new finished text used verbatim. Its reported count (280) was re-measured with python in-session and confirmed exactly 280 — inside the 1–280 gate, no compression needed. Fixes kept: hook names the loop as on-screen text ('What broke at 2am?'), captions tie yellow highlights to the stakes, retention beats carry a concrete -$300 dip at 16s and a 2am reveal that loops back to the 6am alarm, tool chain adds cuts every 2s.
+
+## v2 (superseded) — Quick 15/25 rework, 280 chars, Quick re-review 19/25
+
+Python-measured **280 characters / 280 bytes**, pure ASCII, single line:
 
 Final entry text, python-measured **280 characters / 280 bytes**, pure ASCII, single line:
 

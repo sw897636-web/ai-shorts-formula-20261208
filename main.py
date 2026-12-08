@@ -9,11 +9,11 @@ Applied beat by beat to "I Let My AI Farm a Testnet While I Slept".
 import os
 
 TEMPLATE = (
-    "30s 9:16 H0-2s:6am alarm,+$412;VO+text 'I slept. AI traded.';"
-    "loop:what broke at 2am? C:2-word,Montserrat Black 90 white,"
-    "black stroke,60% up,yellow=$/times. R(s):2-8 log;rehook 8 glitch,"
-    "16 worse;17-26 fix;26-30 2am reveal>alarm. T:GPT-4o,ElevenLabs "
-    "Adam 1.1x,Flux,CapCut caps 30fps"
+    "30s 9:16 H0-2:6am alarm,+$412;VO 'I slept. AI traded' text "
+    "'What broke at 2am?'=loop.C:2-word,Montserrat Black 90 white,"
+    "black stroke,60%up,yellow $/times=stakes.R:2-8 log;rehook 8 "
+    "glitch,16 -$300;16-26 fix;26-30 2am reveal>6am.T:GPT-4o,"
+    "ElevenLabs Adam 1.1x,Flux,CapCut caps cut/2s"
 )
 
 
