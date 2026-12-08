@@ -14,13 +14,13 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-jackxyz72-best-ai-shor
 python3 main.py
 ```
 
-Writes the formula (279 characters, within the 1–280 gate) to `/output/entry.txt` (`$MAKEFUN_OUTPUT_DIR` if set).
+Writes the formula (278 characters, within the 1–280 gate) to `/output/entry.txt` (`$MAKEFUN_OUTPUT_DIR` if set).
 
 ## The formula
 
 Swap-based template — `{}` marks a slot to swap per Short, so the same formula reruns on a new Short by swapping the slot contents.
 
 - **Hook lock (0–2s):** one phone frame holding +$412, voiceover *"I slept, AI traded"*, and on-screen text *"What broke?"* as the open loop.
-- **Caption system:** 2-word pop, Montserrat Black at 8% of frame height, white, placed 60% down, yellow on `$` — the stakes.
-- **Retention map:** re-hook at 5s with 900 shares; 10s −$300 dip; 15s "meant 9"; 20s pays off with a typo twist (`9>900`) loops back to 0s.
-- **Tool chain:** Flux dev image visuals at 9:16, seed 7, `'phone,dark'`; Kling zoom; 11Labs Adam voiceover at 1.1x; CapCut captions with a cut every 2s.
+- **Caption system:** 2-word pop, Montserrat Black at 8% of frame height, white, black edge, placed 60% down, yellow on `$` — the stakes.
+- **Retention map:** re-hook at 5s with 900 shares; 10s −$300 dip; 15s "meant 9"; 20s pays off with the `9>900` twist, loops back to 0s.
+- **Tool chain:** Flux dev image visuals at 9:16, seed 7, `'phone'`; Kling zoom; 11Labs Adam voiceover at 1.1x; CapCut captions with a cut every 2s.

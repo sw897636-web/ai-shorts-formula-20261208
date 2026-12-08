@@ -1,6 +1,14 @@
 # Candidates — Best AI Shorts Formula
 
-## v7 (chosen) — Quick sixth rework, 279 chars
+## v8 (chosen FINAL) — Quick polished version, 278 chars, pairwise winner (margin 2)
+
+Final entry text, python-measured **278 characters / 278 bytes**, pure ASCII, single line:
+
+> 25s,{}=swap.0-2 phone{+$412},VO{I slept,AI traded},txt{What broke?}=loop.2-word pop,Montserrat Black 8%H white,blk edge,60%down,yellow $=stakes.rehook 5{900 shares},10{-$300},15{meant 9},20 pays{9>900}>0s.Flux dev 9:16 seed7'phone',Kling zoom,11Labs Adam 1.1x,CapCut caps,cut 2s
+
+Quick's polished final text used verbatim, including "blk edge", "pays{9>900}" (no "typo") and "seed7'phone'" (no ",dark") exactly as written — no abbreviations expanded or "fixed". Its reported count (278) was re-measured with python in-session and confirmed exactly 278 — two under the 1–280 gate, no compression needed. Fixes kept: swap-based template (`{}` slots, `{ }=swap`), 25s runtime, 0–2s phone frame bundling +$412/VO/on-screen-text loop, 2-word pop Montserrat Black 8%H captions with black edge, 60% down, yellow $ = stakes, re-hooks at 5s (900 shares), 10s (−$300), 15s (meant 9) and 20s pays off with the "9>900" twist looping back to 0s, tool chain Flux dev 9:16 seed 7 'phone' + Kling zoom + 11Labs Adam 1.1x + CapCut caps with cuts every 2s. Pairwise comparison already decided this version; review finished, no more score-chasing. Dropped vs v7: "typo" and ",dark", restored "blk edge".
+
+## v7 (superseded) — Quick sixth rework, 279 chars, Quick re-review 22/25
 
 Final entry text, python-measured **279 characters / 279 bytes**, pure ASCII, single line:
 
