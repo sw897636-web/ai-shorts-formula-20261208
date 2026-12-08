@@ -1,6 +1,14 @@
 # Candidates — Best AI Shorts Formula
 
-## v4 (chosen) — Quick third rework, 280 chars
+## v5 (chosen) — Quick fourth rework, 279 chars
+
+Final entry text, python-measured **279 characters / 279 bytes**, pure ASCII, single line:
+
+> 30s,{}=swap.0-2 frame{alarm,+$412},VO{I slept,AI traded},text{What broke at 2am?}=loop.2-word UPPER,Montserrat Black 90 white,blk edge,60%down,yellow $/times=stakes.2{trades},rehook 8{glitch},16{-$300},26 reveal{typo}>0s.img Flux 9:16 seed7,VO 11Labs Adam 1.1x,CapCut caps+cut/2s
+
+Quick's new finished text used verbatim, including "{}=swap" (not "{}=slot"), "UPPER", "blk edge", "seed7" and "img" exactly as written — no abbreviations expanded or "fixed". Its reported count (279) was re-measured with python in-session and confirmed exactly 279 — one under the 1–280 gate, no compression needed. Fixes kept: swap-based template (`{}` slots, `{ }=swap`), 0–2s frame bundling alarm/+$412/VO/on-screen-text loop, 2-word UPPER Montserrat Black 90 captions with black edge, 60% down, yellow = stakes, retention beats as single-slot moments (2s trades, re-hook 8 glitch, 16 −$300, 26 reveal with a typo twist looping back to 0s), tool chain Flux 9:16 seed 7 + 11Labs Adam 1.1x voice + CapCut caps with cuts every 2s. Dropped vs v4: the "9:16" in the opening and the beat ranges (2–8 / 8–16 / 16–26 / 26–30) in favour of single-slot beats.
+
+## v4 (superseded) — Quick third rework, 280 chars, Quick re-review 21/25
 
 Final entry text, python-measured **280 characters / 280 bytes**, pure ASCII, single line:
 

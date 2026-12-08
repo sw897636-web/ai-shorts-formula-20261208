@@ -2,19 +2,20 @@
 """Best AI Shorts Formula - Lock Hook, Caption & Retention.
 
 Writes one repeatable AI Shorts formula (<=280 chars) to /output/entry.txt.
-30s 9:16 Short, slot-based template: {} marks a slot to fill per Short.
-0-2s frame (alarm, +$412, VO, on-screen-text loop), 2-word captions,
-retention beats with re-hooks at 8s and 16s, Flux + 11Labs + CapCut.
+30s Short, swap-based template: {} marks a slot to swap per Short.
+0-2s frame (alarm, +$412, VO, on-screen-text loop), 2-word UPPER
+captions with black edge, retention beats with re-hooks at 8s and 16s
+and a typo twist at 26s, Flux seed 7 + 11Labs + CapCut.
 Applied beat by beat to "I Let My AI Farm a Testnet While I Slept".
 """
 import os
 
 TEMPLATE = (
-    "30s 9:16,{}=slot.0-2 frame{alarm,+$412},VO{I slept,AI traded},"
-    "text{What broke at 2am?}=loop.2-word caps,Montserrat Black 90 "
-    "white,60%down,yellow $/times=stakes.2-8{trades};8-16{glitch,"
-    "chart};16-26{-$300,fix};26-30{2am}>0s;rehooks 8,16.Flux 9:16,"
-    "11Labs Adam 1.1x,CapCut caps,cut/2s"
+    "30s,{}=swap.0-2 frame{alarm,+$412},VO{I slept,AI traded},"
+    "text{What broke at 2am?}=loop.2-word UPPER,Montserrat Black 90 "
+    "white,blk edge,60%down,yellow $/times=stakes.2{trades},rehook "
+    "8{glitch},16{-$300},26 reveal{typo}>0s.img Flux 9:16 seed7,"
+    "VO 11Labs Adam 1.1x,CapCut caps+cut/2s"
 )
 
 
